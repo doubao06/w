@@ -1,0 +1,116 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>黄先航 - 个人主页</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 动态粒子背景容器 -->
+    <div id="particles-js"></div>
+    
+    <!-- 主内容容器 -->
+    <div class="container">
+        <!-- 头部区域：王者荣耀风格导航栏 -->
+        <header class="honor-header">
+            <div class="logo">荣耀之路</div>
+            <nav>
+                <ul>
+                    <li><a href="#profile">个人档案</a></li>
+                    <li><a href="#hobbies">兴趣领域</a></li>
+                    <li><a href="#life">生活志趣</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- 个人资料卡牌 -->
+        <section id="profile" class="profile-card">
+            <div class="avatar-frame">
+                <img src="https://www.keaitupian.cn/cjpic/frombd/1/253/2326179925/57164906.jpg" alt="黄先航" class="avatar">
+                <div class="level-badge">Lv.30</div>
+            </div>
+            <div class="profile-info">
+                <h1>黄先航<span class="title">前端开发者</span></h1>
+                
+                <!-- 王者荣耀式技能条 -->
+                <div class="skill-bar">
+                    <div class="skill" style="--width: 85%;">
+                        <span>HTML/CSS</span>
+                    </div>
+                    <div class="skill" style="--width: 78%;">
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="skill" style="--width: 90%;">
+                        <span>游戏开发</span>
+                    </div>
+                </div>
+                
+                <p class="bio">
+                    江阳城建职业技术学院计算机应用技术专业 | 热爱动态网站开发与游戏设计
+                    <br>
+                </p>
+            </div>
+        </section>
+
+        <!-- 兴趣区域 -->
+        <section id="hobbies" class="section">
+            <h2><span class="icon">🎮</span>兴趣领域</h2>
+            <div class="hobby-container">
+                <div class="hobby-card" data-hobby="web">
+                    <h3>网页开发</h3>
+                    <p>动态网站设计/响应式布局</p>
+                </div>
+                <div class="hobby-card" data-hobby="game">
+                    <h3>游戏制作</h3>
+                    <p>HTML5小游戏开发</p>
+                </div>
+                <div class="hobby-card" data-hobby="design">
+                    <h3>UI设计</h3>
+                    <p>科技感与中国风融合</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 生活志趣 -->
+        <section id="life" class="section">
+            <h2><span class="icon">🍜</span>生活志趣</h2>
+            <div class="life-grid">
+                <div class="life-item">
+                    <h3>喜爱的美食</h3>
+                    <ul>
+                        <li>霸王茶姬</li>
+                        <li>重庆火锅</li>
+                        <li>烧烤</li>
+                    </ul>
+                </div>
+                <div class="life-item">
+                    <h3>常去地点</h3>
+                    <ul>
+                        <li>重庆</li>
+                        <li>成都</li>
+                        <li>广西</li>
+                    </ul>
+                </div>
+                <div class="life-item">
+                    <h3>运动爱好</h3>
+                    <ul>
+                        <li>羽毛球</li>
+                        <li>跑步</li>
+                        <li>爬山</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- 页脚 -->
+    <footer>
+        <p>© 2026 黄先航的荣耀 </p>
+    </footer>
+
+    <script src="js/particles.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

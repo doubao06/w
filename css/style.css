@@ -1,0 +1,300 @@
+/* style.css */
+/* 基础重置与王者荣耀风格配色 */
+:root {
+    --gold-primary: #f8e71c;
+    --gold-secondary: #d4af37;
+    --honor-red: #e03c3c;
+    --honor-dark: #1a1a1a;
+    --honor-light: #f0f0f0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Microsoft YaHei', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0f1b31 0%, #1a2a4a 100%);
+    color: var(--honor-light);
+    overflow-x: hidden;
+    min-height: 100vh;
+    position: relative;
+}
+
+/* 动态粒子背景 */
+#particles-js {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+/* 响应式容器 */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* 王者荣耀风格导航 */
+.honor-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 2px solid var(--gold-primary);
+    margin-bottom: 30px;
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: bold;
+    background: linear-gradient(to right, var(--gold-primary), var(--gold-secondary));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-shadow: 0 0 10px rgba(216, 173, 25, 0.3);
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: var(--honor-light);
+    text-decoration: none;
+    font-size: 1.1rem;
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: all 0.3s;
+    position: relative;
+}
+
+nav a:hover {
+    color: var(--gold-primary);
+}
+
+nav a::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--gold-primary);
+    transition: width 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* 个人资料卡片 */
+.profile-card {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    background: rgba(26, 26, 26, 0.7);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 30px;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    margin-bottom: 50px;
+}
+
+.avatar-frame {
+    position: relative;
+    border: 3px solid var(--gold-primary);
+    border-radius: 50%;
+    padding: 5px;
+}
+
+.avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    background: #2c3e50;
+}
+
+.level-badge {
+    position: absolute;
+    bottom: 10px;
+    right: -10px;
+    background: var(--honor-red);
+    color: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    border: 2px solid white;
+}
+
+.profile-info h1 {
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+    background: linear-gradient(to right, #f8e71c, #ffffff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.title {
+    font-size: 1.2rem;
+    background: var(--honor-red);
+    color: white;
+    padding: 3px 10px;
+    border-radius: 20px;
+    margin-left: 15px;
+}
+
+/* 技能条样式 */
+.skill-bar {
+    margin: 25px 0;
+}
+
+.skill {
+    height: 30px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    margin-bottom: 15px;
+    overflow: hidden;
+    position: relative;
+}
+
+.skill::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: var(--width);
+    background: linear-gradient(90deg, var(--gold-secondary), var(--gold-primary));
+    border-radius: 15px;
+}
+
+.skill span {
+    position: relative;
+    z-index: 2;
+    padding: 5px 15px;
+    color: white;
+    font-weight: bold;
+}
+
+/* 区域标题 */
+.section h2 {
+    font-size: 2rem;
+    margin: 30px 0 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.icon {
+    font-size: 1.8rem;
+}
+
+/* 兴趣卡片 */
+.hobby-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.hobby-card {
+    background: rgba(40, 40, 60, 0.6);
+    border: 1px solid rgba(248, 231, 28, 0.3);
+    border-radius: 10px;
+    padding: 25px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.hobby-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+    border-color: var(--gold-primary);
+}
+
+.hobby-card h3 {
+    color: var(--gold-primary);
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+}
+
+/* 生活志趣网格 */
+.life-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.life-item {
+    background: rgba(30, 35, 50, 0.7);
+    border-radius: 10px;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.life-item h3 {
+    color: var(--gold-primary);
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(248, 231, 28, 0.3);
+}
+
+.life-item ul {
+    list-style-type: none;
+}
+
+.life-item li {
+    padding: 8px 0;
+    border-bottom: 1px dashed rgba(255, 255, 255, 0.1);
+}
+
+/* 页脚样式 */
+footer {
+    text-align: center;
+    padding: 30px 0;
+    margin-top: 50px;
+    color: rgba(255, 255, 255, 0.6);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .profile-card {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .level-badge {
+        right: 50%;
+        transform: translateX(50%);
+    }
+    
+    nav ul {
+        gap: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hobby-container,
+    .life-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .honor-header {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
